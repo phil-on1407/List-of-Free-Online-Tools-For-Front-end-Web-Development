@@ -251,6 +251,8 @@ List of free online tools and resources in form of web applications or web servi
 - [websiteplanet.com/webtools/imagecompressor](https://www.websiteplanet.com/webtools/imagecompressor) - .png or .jpg compression into optimized .png (allows pictures up to 50MB size)
 
 ![websiteplanet.com/webtools/imagecompressor](https://raw.githubusercontent.com/AndrejGajdos/List-of-Free-Online-Tools-For-Front-end-Web-Development/master/img/websiteplanet.com-webtools-imagecompressor.png)
+- [philon.site image-compress](https://philon.site/free-tools/image-compress) - browser-only image compressor (PNG, JPEG, WebP); files are processed on the device and never uploaded
+
 
 - [bse64.com](http://bse64.com/) - Encode your images into BASE64
 
